@@ -4,12 +4,14 @@ A bash and jq script that prints the prompts you typed across a chosen set of Cl
 
 Started Wed 25 Nov 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![Two noisy coding agent logs become a short list of what the person asked for, in time order, and a missing thread is named.](docs/demo.svg)
+
 ## Requirements
 
 - bash and jq 1.6 or newer
 - Claude Code transcripts (`.jsonl` files) on the machine where you run it
 
-Tested on Linux. It is written to work with the bash that macOS ships, but has not been run on macOS.
+Tested on Linux, and tried on macOS with a newer bash from Homebrew. It is written to work with the bash that macOS ships, but has not been run with it.
 
 ## Install
 

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 294" width="860" height="294" role="img" aria-label="Two noisy coding agent logs become a short list of what the person asked for, in time order, and a missing thread is named." data-look="1.15 8.25 9.45 13.82">
+<title>thread-prompts-af</title>
+<style>text{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#dfe5ee}.l{font:600 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1b2130}
+.h{font:600 12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b97a9}.p{fill:#6fd08c}.c{fill:#fff}.s{opacity:0}.m{opacity:.36}.a{animation:a 14.57s ease-in-out infinite}
+@keyframes s0{0%,2.75%{opacity:0}3.77%,57.31%{opacity:1}58.68%,100%{opacity:0}}
+@keyframes o0{0%,12.35%{opacity:0}13.38%,100%{opacity:1}}
+@keyframes w0{0%,3.43%{width:0}11.67%,100%{width:724px}}
+.s0{animation:s0 14.57s linear infinite}.o0{animation:o0 14.57s linear infinite}.w0{animation:w0 14.57s linear infinite}
+@keyframes h00{0%,17.84%{opacity:0}19.56%,100%{opacity:.36}}.h00{animation:h00 14.57s linear infinite}
+@keyframes h01{0%,28.14%{opacity:0}29.86%,100%{opacity:.36}}.h01{animation:h01 14.57s linear infinite}
+@keyframes h02{0%,38.44%{opacity:0}40.15%,100%{opacity:.36}}.h02{animation:h02 14.57s linear infinite}
+@keyframes s1{0%,59.71%{opacity:0}60.74%,95.54%{opacity:1}96.91%,100%{opacity:0}}
+@keyframes o1{0%,69.32%{opacity:0}70.35%,100%{opacity:1}}
+@keyframes w1{0%,60.40%{width:0}68.63%,100%{width:388px}}
+.s1{animation:s1 14.57s linear infinite}.o1{animation:o1 14.57s linear infinite}.w1{animation:w1 14.57s linear infinite}
+@keyframes h10{0%,74.81%{opacity:0}76.53%,100%{opacity:.36}}.h10{animation:h10 14.57s linear infinite}
+@keyframes a{0.00%{transform:translate(770px,234px)}13.73%{transform:translate(770px,234px)}18.53%{transform:translate(545px,110px)}24.02%{transform:translate(545px,110px)}28.83%{transform:translate(756px,129px)}34.32%{transform:translate(756px,129px)}39.12%{transform:translate(490px,186px)}57.31%{transform:translate(490px,186px)}70.69%{transform:translate(490px,186px)}75.50%{transform:translate(263px,167px)}95.54%{transform:translate(263px,167px)}100.00%{transform:translate(770px,234px)}}
+@keyframes b{0%{width:0}100%{width:860px}}.b{animation:b 14.57s linear infinite}
+@media (prefers-reduced-motion:reduce){.s,.s *,.a,.b{animation:none}.s0{opacity:1}.a,.b{opacity:0}}</style>
+<clipPath id="r"><rect width="860" height="294" rx="12"/></clipPath>
+<g clip-path="url(#r)"><rect width="860" height="294" fill="#161b26"/><rect class="b" y="291" height="3" width="860" fill="#f5b83d" opacity=".55"/></g>
+<circle cx="20" cy="18" r="5.5" fill="#ff5f57"/><circle cx="38" cy="18" r="5.5" fill="#febc2e"/><circle cx="56" cy="18" r="5.5" fill="#28c840"/>
+<text x="430.0" y="22" text-anchor="middle" class="h">thread-prompts-af</text>
+<g class="s s0"><rect x="22" y="40" width="352" height="25" rx="12.5" fill="#f5b83d"/><text x="197.8" y="57" text-anchor="middle" class="l">Two long agent logs, only what you asked for</text>
+<clipPath id="c0"><rect class="w0" x="37.7" y="68" height="20" width="724"/></clipPath>
+<text x="22" y="82" class="p">$</text><text x="37.7" y="82" class="c" clip-path="url(#c0)" xml:space="preserve" textLength="720.4">./thread_user_prompts.sh recipe-box.json | jq -r &#x27;.prompts[] | &quot;\(.ts)  \(.kind)\t\(.text)&quot;&#x27;</text><g class="o0">
+<rect class="m h00" x="270.1" y="94.6" width="279.1" height="19" rx="4" fill="#28c840"/>
+<rect class="m h01" x="591.1" y="113.6" width="169.4" height="19" rx="4" fill="#28c840"/>
+<rect class="m h02" x="270.1" y="170.6" width="224.2" height="19" rx="4" fill="#28c840"/>
+<text x="22" y="108.6" class="t" xml:space="preserve" textLength="524.6">2026-01-05T09:58:00Z  user      Add a search box to the recipe list</text>
+<text x="22" y="127.6" class="t" xml:space="preserve" textLength="743.9">2026-01-05T11:01:00Z  answer    AskUserQuestion: &quot;Search which fields?&quot;=&quot;Title and ingredients&quot;</text>
+<text x="22" y="146.6" class="t" xml:space="preserve" textLength="548.1">2026-01-05T11:20:00Z  user      Make the search ignore capital letters</text>
+<text x="22" y="165.6" class="t" xml:space="preserve" textLength="532.4">2026-01-06T09:30:00Z  user      Turn any recipe into a shopping list</text>
+<text x="22" y="184.6" class="t" xml:space="preserve" textLength="469.8">2026-01-06T11:15:00Z  user      Group the list by shop aisle</text></g></g>
+<g class="s s1"><rect x="22" y="40" width="322" height="25" rx="12.5" fill="#f5b83d"/><text x="183.0" y="57" text-anchor="middle" class="l">A missing thread is named, never skipped</text>
+<clipPath id="c1"><rect class="w1" x="37.7" y="68" height="20" width="388"/></clipPath>
+<text x="22" y="82" class="p">$</text><text x="37.7" y="82" class="c" clip-path="url(#c1)" xml:space="preserve" textLength="383.7">./thread_user_prompts.sh older.json | jq .missing</text><g class="o1">
+<rect class="m h10" x="191.8" y="151.6" width="75.5" height="19" rx="4" fill="#ff5f57"/>
+<text x="22" y="108.6" class="t" xml:space="preserve" textLength="7.8">[</text>
+<text x="22" y="127.6" class="t" xml:space="preserve" textLength="23.5">  {</text>
+<text x="22" y="146.6" class="t" xml:space="preserve" textLength="117.5">    &quot;ssid&quot;: &quot;&quot;,</text>
+<text x="22" y="165.6" class="t" xml:space="preserve" textLength="258.4">    &quot;cc_session_id&quot;: &quot;meal-plan&quot;,</text>
+<text x="22" y="184.6" class="t" xml:space="preserve" textLength="195.8">    &quot;title&quot;: &quot;Meal plan&quot;,</text>
+<text x="22" y="203.6" class="t" xml:space="preserve" textLength="281.9">    &quot;reason&quot;: &quot;transcript not found&quot;</text>
+<text x="22" y="222.6" class="t" xml:space="preserve" textLength="23.5">  }</text>
+<text x="22" y="241.6" class="t" xml:space="preserve" textLength="7.8">]</text></g></g>
+<g class="a"><path d="M0 0 L0 19 L5 14.6 L8.6 22.4 L12 20.9 L8.5 13.3 L15 13 Z" fill="#f5b83d" stroke="#1b2130" stroke-width="1.4"/></g>
+</svg>

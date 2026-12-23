@@ -1,0 +1,20 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      # GitHub's Ubuntu runners ship both tools; smaller images and local runners may not.
+      - name: Install shellcheck and jq if missing
+        run: |
+          if ! command -v shellcheck >/dev/null || ! command -v jq >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y shellcheck jq
+          fi
+      - run: shellcheck thread_user_prompts.sh tests/test.sh
+      - run: ./tests/test.sh

@@ -1,0 +1,4 @@
+{"type":"user","timestamp":"2026-01-05T10:00:00Z","message":{"role":"user","content":"Add a search box to the recipe list."}}
+{"type":"assistant","timestamp":"2026-01-05T10:00:20Z","message":{"role":"assistant","content":[{"type":"text","text":"Done."}]}}
+{"type":"user","timestamp":"2026-01-05T10:01:00Z","message":{"role":"user","content":[{"type":"tool_result","content":"The user answered: \"Search which fields?\"=\"Title and ingredients\". Read the answers carefully and follow them."}]}}
+{"type":"attachment","timestamp":"2026-01-05T10:02:00Z","attachment":{"type":"queued_command","prompt":"Make the search ignore capital letters."}}

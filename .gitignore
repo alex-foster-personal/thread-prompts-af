@@ -1,0 +1,4 @@
+# Your own thread lists and extracted prompts can hold private text.
+/threads.json
+*.prompts.json
+.DS_Store

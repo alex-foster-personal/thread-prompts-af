@@ -1,0 +1,5 @@
+{"name": "recipe-box",
+ "threads": [
+   {"cc_session_id": "00000000-0000-4000-8000-000000000001", "title": "Search page"},
+   {"cc_session_id": "00000000-0000-4000-8000-000000000002", "title": "Not on this machine"}
+ ]}
